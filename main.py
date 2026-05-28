@@ -1,2 +1,5 @@
 print('я араб')
 print('я узбек')
+print('POPA228')
+print('пи')
+print('56')
